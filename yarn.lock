@@ -129,7 +129,7 @@ __metadata:
     "@mangrovedao/context-addresses": ^1.3.4
     "@mangrovedao/mangrove-deployments": ^2.2.2
     "@types/node": ^20.11.5
-    bn.js: ^5.2.1
+    bn.js: ^5.2.2
     husky: ^8.0.3
     lint-staged: ^15.2.0
     mathjs: ^12.3.0
@@ -426,10 +426,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bn.js@npm:^5.2.1":
-  version: 5.2.1
-  resolution: "bn.js@npm:5.2.1"
-  checksum: 3dd8c8d38055fedfa95c1d5fc3c99f8dd547b36287b37768db0abab3c239711f88ff58d18d155dd8ad902b0b0cee973747b7ae20ea12a09473272b0201c9edd3
+"bn.js@npm:^5.2.2":
+  version: 5.2.2
+  resolution: "bn.js@npm:5.2.2"
+  checksum: 4384d35fef785c757eb050bc1f13d60dd8e37662ca72392ae6678b35cfa2a2ae8f0494291086294683a7d977609c7878ac3cff08ecca7f74c3ca73f3acbadbe8
   languageName: node
   linkType: hard
 
